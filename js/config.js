@@ -9,7 +9,7 @@ window.MCS_CONFIG = {
   },
 
   /* ----- Supabase (laisser vide = mode démonstration) ----- */
-  SUPABASE_URL: 'sb_publishable_iiuAagAlN0w1uo2JYUZEOQ_VQr8CThD',
+   SUPABASE_URL: 'https://wqfyheyzwwtybewwdzny.supabase.co',
   SUPABASE_ANON_KEY: 'sb_publishable_iiuAagAlN0w1uo2JYUZEOQ_VQr8CThD',
   STORAGE_BUCKET: '',
 

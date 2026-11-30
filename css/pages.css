@@ -1,4 +1,6 @@
 
+
+
 .hero {
   position: relative;
   overflow: hidden;
@@ -242,6 +244,7 @@
 }
 .auth-card .tabs { margin-bottom: 1.5rem; }
 .auth-intro { margin-bottom: 1rem; color: var(--muted); }
+.auth-forgot { margin-top: 1rem; text-align: center; font-size: 0.95rem; }
 
 .dash-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1.5rem; }
 .dash-head p { color: var(--muted); }

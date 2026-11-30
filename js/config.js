@@ -9,8 +9,8 @@ window.MCS_CONFIG = {
   },
 
   /* ----- Supabase (laisser vide = mode démonstration) ----- */
-  SUPABASE_URL: '',
-  SUPABASE_ANON_KEY: '',
+  SUPABASE_URL: 'sb_publishable_iiuAagAlN0w1uo2JYUZEOQ_VQr8CThD',
+  SUPABASE_ANON_KEY: 'sb_publishable_iiuAagAlN0w1uo2JYUZEOQ_VQr8CThD',
   STORAGE_BUCKET: '',
 
   /* ----- Prix, livraison et taxes (doivent correspondre à sql/schema.sql) ----- */

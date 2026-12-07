@@ -10,8 +10,8 @@ window.MCS_CONFIG = {
 
   /* ----- Supabase (laisser vide = mode démonstration) ----- */
    SUPABASE_URL: 'https://wqfyheyzwwtybewwdzny.supabase.co',
-  SUPABASE_ANON_KEY: 'sb_publishable_iiuAagAlN0w1uo2JYUZEOQ_VQr8CThD',
-  STORAGE_BUCKET: '',
+SUPABASE_ANON_KEY: 'la clé publishable de CE projet',
+STORAGE_BUCKET: 'produits',
 
   /* ----- Prix, livraison et taxes (doivent correspondre à sql/schema.sql) ----- */
   CURRENCY: 'CAD',

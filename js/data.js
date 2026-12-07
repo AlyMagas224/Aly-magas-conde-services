@@ -7,18 +7,10 @@
 
   const configured = Boolean(CONFIG.SUPABASE_URL && CONFIG.SUPABASE_ANON_KEY);
 
-  /*
-   * Retour depuis le lien « mot de passe oublié » : Supabase ajoute à l'adresse un fragment
-   * (#access_token=…&type=recovery, ou #error_code=otp_expired si le lien a expiré).
-   * On le lit tout de suite, avant que la bibliothèque ne nettoie l'adresse.
-   */
   const urlParams = new URLSearchParams(window.location.hash.replace(/^#/, ''));
   const recovery = { active: urlParams.get('type') === 'recovery', expired: Boolean(urlParams.get('error_code')) };
   const SUPABASE_CDN = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js';
 
-  /* ===========================================================================
-   * Messages d'erreur et vérification des codes promotionnels (communs)
-   * ======================================================================== */
 
   /** Transforme le résultat d'une vérification de code en message lisible. */
   function promoMessage(result) {

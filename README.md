@@ -147,8 +147,6 @@ erDiagram
 ### Stockage des photos (Supabase Storage)
 
 Le fichier `sql/storage.sql` crée un bucket public nommé `produits`, limité à 5 Mo par fichier et aux formats JPEG, PNG et WebP. Il est en lecture publique, car les photos s'affichent pour tous les visiteurs. Aucune politique d'écriture n'est créée : le public ne peut ni ajouter ni supprimer de fichiers, les téléversements se font seulement depuis le tableau de bord Supabase.
-
-Quand `STORAGE_BUCKET` est renseigné dans `js/config.js`, la fonction `imageUrl()` de `data.js` transforme le chemin d'image d'un article (par exemple `assets/produits/ecran-24.jpg`) en adresse Storage.
 ## Limites connues
 
 - Pas de paiement en ligne : paiement à la livraison ou virement Interac. Un paiement par carte demanderait un fournisseur comme Stripe.
